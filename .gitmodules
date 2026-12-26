@@ -1,0 +1,10 @@
+[submodule "submodules/clamav"]
+	path = submodules/clamav
+	url = https://github.com/Cisco-Talos/clamav.git
+	# ClamAV's source, pristine, at 1.5.5: the scanner that looks at every new model here (.github/workflows/goldmine.yml, which
+	# installs Ubuntu's package of it). Reference only: a program of its own under the GPLv2, never built or changed here.
+	# A clone leaves it out. To fetch it:  git submodule update --init --checkout submodules/clamav
+	shallow = true
+	ignore = dirty
+	update = none
+	fetchRecurseSubmodules = false
